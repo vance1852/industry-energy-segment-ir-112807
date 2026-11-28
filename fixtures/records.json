@@ -80,6 +80,15 @@
       "serial": "A1",
       "time": 35,
       "count": 46
+    },
+    {
+      "serial": "A0",
+      "time": 25,
+      "count": 8,
+      "replaces": {
+        "time": 25,
+        "count": 7
+      }
     }
   ],
   "issued": [
@@ -92,7 +101,9 @@
       "meter": "A",
       "usage": 17,
       "owner": "east",
-      "confirmed": true
+      "confirmed": true,
+      "rate": 2,
+      "amount": 34
     },
     {
       "id": "K8",
