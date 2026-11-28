@@ -1,0 +1,107 @@
+{
+  "observed": [
+    {
+      "meter": "A",
+      "serial": "A0",
+      "time": 10,
+      "count": 990
+    },
+    {
+      "meter": "A",
+      "serial": "A0",
+      "time": 25,
+      "count": 7
+    },
+    {
+      "meter": "A",
+      "serial": "A1",
+      "time": 50,
+      "count": 50
+    },
+    {
+      "meter": "B",
+      "span": [
+        25,
+        50
+      ],
+      "value": 8
+    }
+  ],
+  "events": [
+    {
+      "kind": "rollover",
+      "serial": "A0",
+      "window": [
+        10,
+        25
+      ]
+    },
+    {
+      "kind": "replace",
+      "old": "A0",
+      "new": "A1",
+      "at": 30,
+      "start": 44
+    }
+  ],
+  "tariffs": [
+    [
+      0,
+      35,
+      2
+    ],
+    [
+      35,
+      60,
+      4
+    ]
+  ],
+  "split": [
+    [
+      0,
+      35,
+      "east",
+      1
+    ],
+    [
+      35,
+      60,
+      "west",
+      1
+    ]
+  ],
+  "late": [
+    {
+      "serial": "A0",
+      "time": 30,
+      "count": 10
+    },
+    {
+      "serial": "A1",
+      "time": 35,
+      "count": 46
+    }
+  ],
+  "issued": [
+    {
+      "id": "K7",
+      "span": [
+        10,
+        25
+      ],
+      "meter": "A",
+      "usage": 17,
+      "owner": "east",
+      "confirmed": true
+    },
+    {
+      "id": "K8",
+      "span": [
+        25,
+        50
+      ],
+      "meter": "A",
+      "state": "pending"
+    }
+  ]
+}

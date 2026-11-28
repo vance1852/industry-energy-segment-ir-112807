@@ -1,0 +1,6 @@
+meter A : cumulative kWh modulo 1000
+meter B : interval kWh
+usage Main = delta(A)
+allocation East = Main share east_by_shift
+allocation West = Main share west_by_shift
+usage Bench = energy(B)
