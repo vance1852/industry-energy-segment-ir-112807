@@ -1,0 +1,8 @@
+# 公用段 Common 挂总表，两条子线 L1/L2 分别计量；公用段用量 = 总表 - 两条子线
+meter Common : cumulative kWh
+meter L1 : cumulative kWh of Common
+meter L2 : cumulative kWh of Common
+usage Total = delta(Common)
+usage LineOne = delta(L1)
+usage LineTwo = delta(L2)
+usage Shared = delta(Common) - delta(L1) - delta(L2)

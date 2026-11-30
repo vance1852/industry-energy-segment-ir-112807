@@ -1,0 +1,21 @@
+{
+  "observed": [
+    { "meter": "A", "serial": "A0", "time": 0, "count": 0 },
+    { "meter": "A", "serial": "A0", "time": 30, "count": 5 },
+    { "meter": "A", "serial": "A0", "time": 40, "count": 7 },
+    { "meter": "A", "serial": "A0", "time": 60, "count": 10 }
+  ],
+  "events": [],
+  "tariffs": [[0, 60, 1]],
+  "split": [
+    [0, 30, "east", 0.5],
+    [0, 30, "west", 0.5],
+    [30, 40, "east", 1],
+    [40, 50, "west", 0.5]
+  ],
+  "stations": [
+    { "owner": "east", "windows": [[30, 40, false]] }
+  ],
+  "late": [],
+  "issued": []
+}

@@ -1,0 +1,16 @@
+{
+  "name": "workshop-energy-metering",
+  "version": "1.0.0",
+  "description": "产线能耗计量公式的时间语义编译、月内补抄与车间分摊结算（仅标准库）",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test",
+    "report": "node cli.mjs report",
+    "compile": "node cli.mjs compile",
+    "settle": "node cli.mjs settle"
+  },
+  "license": "UNLICENSED"
+}

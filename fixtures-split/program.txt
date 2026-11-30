@@ -1,0 +1,4 @@
+meter A : cumulative kWh
+usage Main = delta(A)
+allocation East = Main share shifts
+allocation West = Main share shifts

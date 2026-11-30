@@ -1,0 +1,4 @@
+meter A : cumulative kWh modulo 1000
+usage Main = delta(A)
+usage PeakPower = power(delta(A), [10, 40))
+usage Slice = delta(A)[20, 30)

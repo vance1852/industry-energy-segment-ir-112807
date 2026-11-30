@@ -1,0 +1,11 @@
+{
+  "observed": [
+    { "meter": "A", "serial": "A0", "time": 0, "count": 0 },
+    { "meter": "A", "serial": "A0", "time": 60, "count": 12 }
+  ],
+  "events": [],
+  "tariffs": [[0, 60, 1]],
+  "split": [[0, 60, "east", 1]],
+  "late": [],
+  "issued": []
+}

@@ -1,0 +1,18 @@
+{
+  "observed": [
+    { "meter": "Common", "serial": "C0", "time": 0, "count": 0 },
+    { "meter": "Common", "serial": "C0", "time": 60, "count": 20 },
+    { "meter": "L1", "serial": "L10", "time": 0, "count": 0 },
+    { "meter": "L1", "serial": "L10", "time": 60, "count": 7 },
+    { "meter": "L2", "serial": "L20", "time": 0, "count": 0 },
+    { "meter": "L2", "serial": "L20", "time": 60, "count": 8 }
+  ],
+  "events": [],
+  "tariffs": [[0, 60, 1]],
+  "split": [
+    [0, 60, "east", 0.6],
+    [0, 60, "west", 0.4]
+  ],
+  "late": [],
+  "issued": []
+}

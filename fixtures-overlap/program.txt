@@ -1,0 +1,5 @@
+meter A : cumulative kWh
+usage Main = delta(A)
+usage DoubleCount = delta(A)[0, 40) + delta(A)[20, 60)
+usage BadType = delta(A) + energy(A)
+usage ZeroPower = power(delta(A), [30, 30))
